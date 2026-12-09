@@ -35,13 +35,10 @@ Figma
 
 ## CODE:
 
-'''ss1
 
 
 <div style="width: 360px; height: 640px; padding: 10px; transform: rotate(180deg); transform-origin: 0 0; background-image: url(https://via.placeholder.com/360x640); flex-direction: column; justify-content: flex-start; align-items: flex-start; gap: 10px; display: inline-flex"></div>
-'''
 
-'''ss2
 
 
 <div style="width: 360px; height: 640px; position: relative; background-image: url(https://via.placeholder.com/360x640)">
@@ -50,9 +47,7 @@ Figma
   <div style="width: 188px; height: 236px; left: 71px; top: 186px; position: absolute; background: #D681DD"></div>
   <div style="width: 184px; height: 229px; left: 98px; top: 192px; position: absolute; color: black; font-size: 14px; font-family: Inter; font-style: italic; font-weight: 400; word-wrap: break-word"> SOLO SINGING<br/>   <br/>DANCING <br/><br/>FASHION WALK <br/><br/>HERO & HEROINE DAY<br/><br/>RETRO DAY <br/><br/>SPORTS EVENTS<br/><br/>TRACK EVENTS</div>
 </div>
-'''
 
-'''ss3
 
 
 <div style="width: 360px; height: 640px; position: relative; background-image: url(https://via.placeholder.com/360x640)">
@@ -70,9 +65,7 @@ Figma
   <div style="width: 155px; height: 50px; left: 94px; top: 468px; position: absolute; color: black; font-size: 16px; font-family: Inter; font-style: italic; font-weight: 400; word-wrap: break-word">DEPARTMENT</div>
   <div style="width: 163px; height: 35px; left: 175px; top: 576px; position: absolute; color: #0B0101; font-size: 20px; font-family: Inter; font-weight: 700; word-wrap: break-word">REGISTER</div>
 </div>
-'''
 
-'''ss4
 
 
 <div style="width: 360px; height: 640px; position: relative; background-image: url(https://via.placeholder.com/360x640)">
@@ -80,7 +73,7 @@ Figma
   <div style="width: 175px; height: 33px; left: 17px; top: 209px; position: absolute"><span style="color: #DE0DB0; font-size: 30px; font-family: Inter; font-weight: 600; word-wrap: break-word">C0NTACT:<br/></span><span style="color: #FF1010; font-size: 30px; font-family: Inter; font-weight: 600; word-wrap: break-word">      <br/></span></div>
   <div style="width: 304px; height: 138px; left: 71px; top: 267px; position: absolute"><span style="color: black; font-size: 20px; font-family: Inter; font-weight: 900; word-wrap: break-word">Hariharan.A<br/></span><span style="color: #FF1010; font-size: 20px; font-family: Inter; font-weight: 600; word-wrap: break-word"><br/></span><span style="color: #080E06; font-size: 20px; font-family: Inter; font-weight: 900; word-wrap: break-word">hariharana59@gmail.com<br/></span><span style="color: black; font-size: 20px; font-family: Inter; font-weight: 600; word-wrap: break-word"><br/>9360167882<br/></span><span style="color: black; font-size: 20px; font-family: Inter; font-weight: 600; word-wrap: break-word"><br/><br/></span></div>
 </div>
-'''
+
  
 
 
